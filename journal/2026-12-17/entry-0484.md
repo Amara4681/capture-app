@@ -1,0 +1,3 @@
+# 2026-12-17 — entry 0484
+
+Daily progress note for 2026-12-17.
